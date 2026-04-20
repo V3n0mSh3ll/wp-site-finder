@@ -15,10 +15,35 @@ Works by checking HTTP headers, page content, and known WP paths like `/wp-login
 - SSL verification toggle
 - 3-layer detection: headers, body content, known WP paths
 
-## Install
+## Setup
+
+### Windows
 
 ```bash
+git clone https://github.com/V3n0mSh3ll/wp-site-finder.git
+cd wp-site-finder
 pip install -r requirements.txt
+python wp_finder.py --help
+```
+
+### Linux (Ubuntu/Kali/Debian)
+
+```bash
+sudo apt update && sudo apt install python3 python3-pip git -y
+git clone https://github.com/V3n0mSh3ll/wp-site-finder.git
+cd wp-site-finder
+pip3 install -r requirements.txt
+python3 wp_finder.py --help
+```
+
+### Termux (Android)
+
+```bash
+pkg update && pkg install python git -y
+git clone https://github.com/V3n0mSh3ll/wp-site-finder.git
+cd wp-site-finder
+pip install -r requirements.txt
+python wp_finder.py --help
 ```
 
 Only dependency is `requests`.
