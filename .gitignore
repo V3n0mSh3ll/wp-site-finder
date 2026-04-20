@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+Lib/
+Scripts/
+*.progress
+
+# scan data
+002.txt
+00live.txt
+pk-live.txt
+pk.txt
+targets.txt
+wp_live.txt
+wp_finder_commands.txt
